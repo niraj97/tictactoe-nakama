@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "ES5",
+        "lib": [
+            "ES5",
+            "ES6"
+        ],
+        "strict": false,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "typeRoots": [
+            "./node_modules"
+        ],
+        "outFile": "../data/modules/tictactoe.js"
+    },
+    "files": [
+        "./tictactoe.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}

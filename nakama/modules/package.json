@@ -1,0 +1,14 @@
+{
+    "name": "tictactoe-nakama-modules",
+    "version": "1.0.0",
+    "description": "Nakama server modules for Tic-Tac-Toe",
+    "scripts": {
+        "build": "esbuild tictactoe.ts --bundle --platform=node --target=es2020 --outfile=../data/modules/tictactoe.js --external:nakama-runtime",
+        "watch": "esbuild tictactoe.ts --bundle --platform=node --target=es2020 --outfile=../data/modules/tictactoe.js --external:nakama-runtime --watch"
+    },
+    "devDependencies": {
+        "nakama-runtime": "https://github.com/heroiclabs/nakama-common",
+        "esbuild": "^0.24.0",
+        "typescript": "^5.0.0"
+    }
+}
